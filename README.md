@@ -1,0 +1,1 @@
+This is the Shopping Page Project from "The Odin Project". It is meant to be a sample of a shopping page design.

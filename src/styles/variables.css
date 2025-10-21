@@ -1,0 +1,19 @@
+:root{
+    --bg: #0a0a12;
+  --surface: #121225;
+  --elevated: #1a1a33;
+  --text: #f3f4f6;
+  --muted: #a5a5be;
+  --accent: #8b5cf6;
+  --accent-strong: #22d3ee;
+  --danger: #f43f5e;
+  --success: #10b981;
+  --warning: #eab308;
+
+  --border: #242445;
+  --ring: #7c3aed;
+  --shadow: 0 12px 40px rgba(0,0,0,.55);
+  --iconSize: clamp(2rem);
+  --grad-1: linear-gradient(135deg, #7c3aed, #22d3ee);
+  --grad-2: linear-gradient(135deg, #9333ea, #60a5fa);
+}
